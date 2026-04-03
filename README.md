@@ -92,14 +92,7 @@ Given the class imbalance, the following metrics are used:
 
 Threshold tuning is also performed to improve the balance between false positives and false negatives.
 
-## Main results
 
-You can summarize your results here, for example:
-
-- **LSTM**: `F1 = ...`, `ROC-AUC = ...`, `PR-AUC = ...`
-- **BERT**: `F1 = ...`, `ROC-AUC = ...`, `PR-AUC = ...`
-
-Example conclusion:
 > The LSTM model provides a strong baseline, while BERT allows us to test whether transfer learning improves performance on short and noisy SMS messages.
 
 ## Tech stack
